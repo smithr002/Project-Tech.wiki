@@ -1,3 +1,8 @@
+- [Style guide](#style-guide)
+- [Job stories](#job-stories)
+- [Sitemap](#sitemap)
+- [Wireframes](#wireframes)
+
 ## Style guide
 
 After researching the other datingsites I created an inspiration board with their logo’s, colours and more to help me create my own style for the website.
