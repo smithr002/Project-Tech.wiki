@@ -22,7 +22,7 @@ Parship is a datingsite that uses scientific calculations to match users to each
 * Matching points
 * Chatting
 
-##Innercircle
+## Innercircle
 
 Innercircle is a datingsite for the elite. Users will have to be invited to start using the dating platform. Users can not only chat wit each other on the platform but Innercircle also organises events for their users to meet. Innercircle uses the colour blue, because that colour is associated with the word royal and thats what the inner circle is all about. The feeling of importance. Some features of the app are:
 
@@ -30,11 +30,11 @@ Innercircle is a datingsite for the elite. Users will have to be invited to star
 * Meeting up abroad
 * Exclusive events
 
-##Conclusion
+## Conclusion
 
 Every dating platform focusses on different target groups with a different point of view. The different platforms created there own features that suit their target groups. By styling the website the correct way you will attract the correct target group.
 
-##User intentions
+## User intentions
 
 Users on my dating app mainly want to:
 
