@@ -37,6 +37,10 @@ Innercircle is a datingsite for the elite. Users will have to be invited to star
 
 Every dating platform focusses on different target groups with a different point of view. The different platforms created there own features that suit their target groups. By styling the website the correct way you will attract the correct target group.
 
+# Concept
+
+On the datingsite users can match with other users by scrolling through their compatibility list, this is a list of users that have compatible workout routines and gym level, the user can then like their feed and if it’s a match they can start chatting. If users want to meet up they can press the lift button. The app will show a list of gyms located between the two users and they can pick a time together. For safety reasons I made sure a couple can only ‘lift’ after chatting to each other for a week. This way they know each other well enough to start working out together. To make the dating site more appealing to people I added a feed where users can share pictures and workout videos. These will also appear on your profile so other users can see what kind of workouts you do.
+
 ## User intentions
 
 Users on my dating app mainly want to:
@@ -55,7 +59,6 @@ Users on my dating app mainly want to:
 * Woman looking for man
 * Man looking for man
 * Woman looking for women
-* User looking for other user using the same local gym
 * User looking for other user with a matching workout routine
 * User looking for workout event
 
@@ -75,4 +78,4 @@ Users on my dating app mainly want to:
 * Liking
 * Chatting
 * Lifting (meeting up with someone)
-* Ranking
+* Posting
