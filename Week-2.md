@@ -33,6 +33,6 @@ When I am single and like to workout, I want to sign up for a datingsite for gym
 
 ![](https://github.com/smithr002/Project-Tech/blob/master/images/screencapture-file-Users-RSmith-Creative-Cloud-Files-jaar-2-blok-3-index-html-2019-05-27-14_15_42.png)
 
-![] (https://github.com/smithr002/Project-Tech/blob/master/images/screencapture-file-Users-RSmith-Creative-Cloud-Files-jaar-2-blok-3-signup-html-2019-05-27-14_19_47.png)
+![](https://github.com/smithr002/Project-Tech/blob/master/images/screencapture-file-Users-RSmith-Creative-Cloud-Files-jaar-2-blok-3-signup-html-2019-05-27-14_19_47.png)
 
-![] (https://github.com/smithr002/Project-Tech/blob/master/images/iPhone%206-7-8%20Plus%20–%201.png)
+![](https://github.com/smithr002/Project-Tech/blob/master/images/iPhone%206-7-8%20Plus%20–%201.png)
