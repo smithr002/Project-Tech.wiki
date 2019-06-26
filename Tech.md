@@ -1,3 +1,15 @@
+- [Code editer](#code-editer)
+- [Extensions](#extensions)
+  * [EJS language support](#ejs-language-support)
+  * [HTML snippets](#html-snippets)
+  * [Auto close tag](#auto-close-tag)
+- [Linters](#linters)
+  * [ESlint](#eslint)
+  * [JSlint](#jslint)
+  * [JSHint](#jshint)
+- [Command line](#command-line)
+- [Github workflow](#github-workflow)
+
 # Code editer
 
 Before I started working on this project I used to work with the code editor named Brackets. Brackets is a lightweight, modern code editor. A couple of selling points for brackets are:
