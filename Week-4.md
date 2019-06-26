@@ -8,8 +8,8 @@
   * [Research questions](#research-questions)
   * [Test method](#test-method)
 - [Results](#results)
-  * [Test person; Ramon Mijers:](#test-person--ramon-mijers-)
-  * [Test person 2; Sam Veldhuis:](#test-person-2--sam-veldhuis-)
+  * [Ramon Mijers](#test-person--ramon-mijers-)
+  * [Sam Veldhuis](#test-person-2--sam-veldhuis-)
 
 # Requirementlist
 
